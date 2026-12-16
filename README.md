@@ -1,63 +1,52 @@
-# Inova Maranhão - Desafio 1
+# Kevin Silva Lopes — Portfólio profissional
 
-Portfólio pessoal gamificado desenvolvido para o primeiro desafio do programa Inova Maranhão / Trilhas.
-O visitante assume o papel de “Jogador 1” e navega pelas informações profissionais como missões de um
-jogo arcade.
+[![Portfólio](https://img.shields.io/badge/Ver_Portfólio-2563EB?style=for-the-badge)](https://pkevin333.github.io/Inova-Maranhao-Desafio-1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kevinsilvalopes-adm/)
 
-## Tecnologias utilizadas
+## Sobre o projeto
 
-- HTML5 semântico;
-- CSS3;
-- Google Fonts: Press Start 2P e Sora.
+Portfólio pessoal iniciado no Desafio 1 do Programa Trilhas / Inova Maranhão, originalmente apresentado em estilo arcade. No desafio final, o projeto foi atualizado para uma identidade profissional, com foco na conexão entre administração, tecnologia, análise de dados e desenvolvimento web.
 
-O projeto não utiliza JavaScript, frameworks ou bibliotecas de componentes.
+## Funcionalidades
+
+- Apresentação pessoal e trajetória profissional.
+- Galeria de projetos com filtro dinâmico por categoria.
+- Habilidades técnicas, formação acadêmica e experiência.
+- Navegação responsiva para computadores e celulares.
+- Links para os repositórios no GitHub e para o LinkedIn.
+- Navegação por teclado, estados de foco visíveis e respeito à preferência por movimento reduzido.
+
+## Tecnologias
+
+HTML5 semântico, CSS3 responsivo e JavaScript puro, sem dependências de execução. O HTML atual contém os estilos e o script do portfólio; a versão gamificada anterior permanece no histórico do Git.
 
 ## Como executar
 
-Não é necessário instalar dependências.
+```bash
+git clone https://github.com/PKevin333/Inova-Maranhao-Desafio-1.git
+cd Inova-Maranhao-Desafio-1
+```
 
-### Opção 1 — abrir diretamente
-
-1. Baixe ou clone este repositório;
-2. Abra a pasta do projeto;
-3. Dê dois cliques no arquivo `index.html`.
-
-O portfólio será aberto no navegador padrão.
-
-### Opção 2 — servidor local
-
-Caso tenha o Python instalado, abra o terminal na pasta do projeto e execute:
+Abra `index.html` diretamente no navegador ou execute um servidor local:
 
 ```bash
 python -m http.server 8000
 ```
 
-Depois, acesse `http://localhost:8000` no navegador.
+Acesse http://localhost:8000.
 
-## Estrutura do projeto
+## Publicação
 
-```text
-.
-├── assets/
-│   ├── projects/
-│   ├── favicon.svg
-│   └── kevin-silva.png
-├── index.html
-├── style.css
-└── README.md
-```
+O projeto está configurado para publicação pelo GitHub Pages a partir da branch `main` e da pasta raiz.
 
-## Funcionalidades
+URL: https://pkevin333.github.io/Inova-Maranhao-Desafio-1/
 
-- Perfil profissional em estilo arcade;
-- Barra de nível e lista de habilidades;
-- Seção “Sobre mim” em formato de ficha de jogador;
-- Links para projetos publicados no GitHub;
-- Acesso aos certificados no Google Drive;
-- Fundo personalizado e animado apenas com CSS;
-- Layout responsivo para computadores e celulares;
-- Navegação acessível por teclado.
+## Projetos relacionados
+
+- [Desafio Trilhas 2](https://github.com/PKevin333/Desafio-Trilhas-2)
+- [Study Always](https://github.com/PKevin333/Study-Always)
+- [Trilhas Project](https://github.com/PKevin333/trilhas-project)
 
 ## Autor
 
-Desenvolvido por **Kevin Silva Lopes**.
+Kevin Silva Lopes — Programa Trilhas.
