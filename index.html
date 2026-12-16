@@ -1,177 +1,59 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfólio gamificado de Kevin Silva Lopes, desenvolvedor Front-end no Programa Trilhas." />
-    <title>Kevin Silva Lopes | Portfólio Front-end</title>
-
-    <!-- Fontes do projeto -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Sora:wght@400;600;800&display=swap" rel="stylesheet" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-
-  <body>
-    <!-- Cenário arcade exclusivo -->
-    <div class="arcade-scene" aria-hidden="true">
-      <span class="arcade-scene__label arcade-scene__label--brand">INOVA MARANHÃO</span>
-      <span class="arcade-scene__label arcade-scene__label--code">&lt;/&gt;</span>
-      <span class="arcade-scene__label arcade-scene__label--slz">SLZ</span>
-      <span class="arcade-scene__label arcade-scene__label--dev">DEV 01</span>
-      <span class="arcade-scene__pixel arcade-scene__pixel--one"></span>
-      <span class="arcade-scene__pixel arcade-scene__pixel--two"></span>
-      <span class="arcade-scene__pixel arcade-scene__pixel--three"></span>
-      <span class="arcade-scene__trail arcade-scene__trail--left"></span>
-      <span class="arcade-scene__trail arcade-scene__trail--right"></span>
-    </div>
-
-    <!-- HUD superior -->
-    <header class="hud" aria-label="Status do jogador">
-      <p>JOGADOR 1</p>
-      <p>FASE 1 <span aria-hidden="true">·</span> TRILHAS</p>
-    </header>
-
-    <main>
-      <!-- Cartão do jogador -->
-      <section class="player-card" aria-labelledby="player-name">
-        <img
-          class="player-card__photo"
-          src="assets/kevin-silva.png"
-          alt="Foto de Kevin Silva Lopes"
-          width="112"
-          height="112"
-        />
-
-        <div class="player-card__heading">
-          <p class="pixel-label">PERFIL DO JOGADOR</p>
-          <h1 id="player-name">Kevin Silva</h1>
-          <p class="player-card__subtitle">Desenvolvedor Front-end no Programa Trilhas</p>
-        </div>
-
-        <!-- Nível e experiência -->
-        <div class="level" aria-label="Nível 1, experiência em 40 por cento">
-          <span class="level__badge">NV 01</span>
-          <span class="level__bar" aria-hidden="true"><span></span></span>
-          <span class="level__xp">XP</span>
-        </div>
-
-        <!-- Habilidades atuais -->
-        <div class="skills">
-          <h2>SKILLS</h2>
-          <ul>
-            <li>Fundamentos da Web com HTML</li>
-            <li>Controle de versão com Git e GitHub</li>
-            <li>CSS: Estilização e Layout</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Menu de missões -->
-      <nav class="missions" aria-label="Missões do portfólio">
-        <a class="mission" href="#sobre">
-          <span class="mission__number mission__number--pink">01</span>
-          <span class="mission__text">
-            <strong>Sobre mim</strong>
-            <small>Missão inicial <span aria-hidden="true">·</span> conheça o jogador</small>
-          </span>
-          <span class="mission__arrow" aria-hidden="true">▶</span>
-        </a>
-
-        <a class="mission" href="#projetos">
-          <span class="mission__number mission__number--yellow">02</span>
-          <span class="mission__text">
-            <strong>Veja meus projetos</strong>
-            <small>Fases desbloqueadas <span aria-hidden="true">·</span> jogue cada projeto</small>
-          </span>
-          <span class="mission__arrow" aria-hidden="true">▶</span>
-        </a>
-
-        <a class="mission" href="https://drive.google.com/drive/folders/1oop1-gEi9htgSpjJxeO88DejiIKXkfHE?usp=sharing" target="_blank" rel="noopener noreferrer">
-          <span class="mission__number mission__number--green">03</span>
-          <span class="mission__text">
-            <strong>Veja meus certificados</strong>
-            <small>Conquistas <span aria-hidden="true">·</span> troféus da jornada</small>
-          </span>
-          <span class="mission__arrow" aria-hidden="true">↗</span>
-        </a>
-      </nav>
-
-      <!-- Conteúdo da missão Sobre mim -->
-      <section class="mission-panel" id="sobre" aria-labelledby="about-title">
-        <p class="pixel-label">MISSÃO 01</p>
-        <h2 id="about-title">Sobre mim</h2>
-
-        <!-- Ficha resumida do jogador -->
-        <dl class="player-info">
-          <div class="player-info__item player-info__item--pink">
-            <dt>CLASSE</dt>
-            <dd>Desenvolvedor Front-end</dd>
-          </div>
-          <div class="player-info__item player-info__item--yellow">
-            <dt>ORIGEM</dt>
-            <dd>São Luís, Maranhão</dd>
-          </div>
-          <div class="player-info__item player-info__item--green">
-            <dt>OBJETIVO</dt>
-            <dd>Criar soluções digitais</dd>
-          </div>
-        </dl>
-
-        <!-- Histórico e conhecimentos -->
-        <div class="player-bio">
-          <h3>HISTÓRICO DO JOGADOR</h3>
-          <p>
-            Profissional de Tecnologia da Informação com experiência em projetos tecnológicos,
-            desenvolvimento de soluções digitais, análise de dados e otimização de processos.
-          </p>
-          <p>
-            No Projeto Brisas, da Universidade Estadual do Maranhão, contribuiu para o desenvolvimento
-            de uma plataforma de registro de imóveis voltada à digitalização e modernização de processos.
-          </p>
-
-          <dl class="player-details">
-            <div>
-              <dt>FERRAMENTAS</dt>
-              <dd>Excel e Power BI</dd>
-            </div>
-            <div>
-              <dt>MÉTODOS</dt>
-              <dd>Scrum e Kanban</dd>
-            </div>
-            <div>
-              <dt>FOCO</dt>
-              <dd>Inovação, colaboração e melhoria de fluxos</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <!-- Conteúdo da missão Projetos -->
-      <section class="mission-panel" id="projetos" aria-labelledby="projects-title">
-        <p class="pixel-label">MISSÃO 02</p>
-        <h2 id="projects-title">Projetos desbloqueados</h2>
-        <ul class="project-list">
-          <li><a href="https://github.com/PKevin333/Study-Always" target="_blank" rel="noopener noreferrer">Study Always <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/PKevin333/Plano-Aprovado" target="_blank" rel="noopener noreferrer">Plano Aprovado <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/PKevin333/scanner-sipac" target="_blank" rel="noopener noreferrer">Scanner SIPAC <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/PKevin333/trilhas-project" target="_blank" rel="noopener noreferrer">Trilhas Project <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </section>
-
-      <!-- Acesso ao GitHub -->
-      <a class="github-link" href="https://github.com/PKevin333?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28">
-          <path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.22c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.71 5.39-5.29 5.68.42.36.79 1.06.79 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z" />
-        </svg>
-      </a>
-    </main>
-
-    <!-- Créditos -->
-    <footer>
-      <p>Feito por Kevin Silva Lopes</p>
-    </footer>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kevin Silva Lopes — Administração, tecnologia, projetos de desenvolvimento web, análise de dados e automação de processos.">
+<meta name="theme-color" content="#0b1120">
+<meta property="og:title" content="Kevin Silva Lopes | Administração & Tecnologia">
+<meta property="og:description" content="Conheça meus projetos, experiência e formação profissional.">
+<title>Kevin Silva Lopes | Administração & Tecnologia</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1120;--panel:#111a2b;--panel2:#162237;--line:#26354b;--text:#f1f5f9;--muted:#a5b5ca;--blue:#60a5fa;--bright:#3b82f6;--width:1160px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid #93c5fd;outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12;letter-spacing:-.045em}h2{font-size:clamp(2rem,4vw,3.2rem)}h3{font-size:1.45rem}p{color:var(--muted)}.wrap{width:min(var(--width),calc(100% - 48px));margin:auto}.skip{position:fixed;left:20px;top:-100px;background:var(--text);color:var(--bg);padding:12px;z-index:100}.skip:focus{top:12px}.header{position:sticky;top:0;background:#0b1120ee;backdrop-filter:blur(16px);z-index:20;border-bottom:1px solid #223047}.nav{height:73px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;gap:12px;align-items:center;font-weight:750;letter-spacing:-.04em}.mark{width:38px;height:38px;display:grid;place-items:center;background:#1b3455;color:#bfdbfe;border:1px solid #3b6aa2;border-radius:11px;font-size:15px;letter-spacing:-.08em}.navlinks{display:flex;align-items:center;gap:26px;color:#b9c7d9;font-size:14px;font-weight:600}.navlinks a:hover,.navlinks a.active{color:#93c5fd}.navlinks .contact-link{padding:8px 17px;border:1px solid #3761a0;border-radius:8px;color:#dbeafe}.menu{display:none;color:var(--text);border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:7px 12px}.hero{overflow:hidden;position:relative;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 37%,#1d3b6938 0,transparent 58%)}.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#6b91c406 1px,transparent 1px),linear-gradient(90deg,#6b91c406 1px,transparent 1px);background-size:50px 50px;mask-image:linear-gradient(90deg,transparent,#000)}.hero-inner{position:relative;display:grid;grid-template-columns:1.42fr 1fr;align-items:center;gap:60px;padding:96px 0 86px;min-height:520px}.eyebrow{font-family:ui-monospace,Consolas,monospace;color:#93c5fd;font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:20px}.hero h1{font-size:clamp(3.1rem,6.4vw,5.7rem);font-weight:800;letter-spacing:-.075em}.hero h1 span{display:block;color:#93c5fd}.hero .intro{font-size:clamp(1.05rem,2vw,1.22rem);max-width:600px;margin:23px 0 30px;line-height:1.65}.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;border-radius:8px;padding:10px 18px;font-size:15px;font-weight:700;transition:transform .18s,background .18s,border-color .18s;border:1px solid var(--line)}.btn:hover{transform:translateY(-2px);border-color:#6da9fa}.btn.primary{background:#2563eb;color:white;border-color:#3b82f6;box-shadow:0 8px 28px #2563eb33}.btn.primary:hover{background:#1d4ed8}.btn.secondary{background:#142034;color:#e0edff}.loc{color:var(--muted);font-size:14px;margin-top:25px;display:flex;align-items:center;gap:9px}.loc::before{content:"";width:7px;height:7px;background:#93c5fd;border-radius:50%;box-shadow:0 0 12px #60a5fa88}.profile-panel{position:relative;border:1px solid #354962;border-radius:17px;background:linear-gradient(145deg,#1c2e48,#0e1829 60%);padding:26px;box-shadow:0 30px 80px #02061780;overflow:hidden}.profile-panel::after{content:"";position:absolute;width:210px;height:210px;border:1px solid #6ca0ed22;border-radius:50%;right:-100px;top:-100px;box-shadow:0 0 0 35px #6ca0ed0c,0 0 0 70px #6ca0ed08;pointer-events:none}.terminal-bar{display:flex;align-items:center;gap:6px;margin-bottom:30px}.terminal-bar i{width:8px;height:8px;border-radius:50%;background:#53647b}.terminal-bar i:first-child{background:#60a5fa}.terminal-bar span{margin-left:auto;color:#9eb2ca;font:12px ui-monospace,monospace}.panel-name{font:700 15px ui-monospace,monospace;color:#7fb4fb;letter-spacing:.04em}.profile-panel h2{font-size:2.1rem;margin:12px 0 24px;letter-spacing:-.055em}.panel-list{list-style:none;margin:0;padding:0;display:grid;gap:13px}.panel-list li{display:flex;align-items:center;gap:13px;border-top:1px solid #3c4e6566;padding-top:13px;color:#d9e5f2;font-size:15px}.symbol{display:grid;place-items:center;width:38px;height:38px;border-radius:9px;background:#233b5f;color:#a4caff;font:700 17px ui-monospace,monospace;flex:none}.panel-foot{margin-top:24px;color:#a5b5ca;font-size:13px;display:flex;align-items:center;gap:9px}.panel-foot b{color:#93c5fd;font-weight:600}.section{padding:76px 0;border-bottom:1px solid #253249}.section-head{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:33px}.section-head .eyebrow{margin-bottom:10px}.section-head p{max-width:460px;font-size:16px}.filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filter button{color:#b6c7da;border:1px solid #293c55;background:#111c2d;cursor:pointer;padding:8px 15px;border-radius:7px;font-size:14px;font-weight:600}.filter button[aria-pressed="true"]{color:#dbeafe;background:#213c64;border-color:#5186ca}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.project{background:#111a2b;border:1px solid #2a394f;border-radius:13px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}.project:hover{transform:translateY(-4px);border-color:#537eae}.project[hidden]{display:none}.visual{height:167px;position:relative;overflow:hidden;display:grid;place-items:center;border-bottom:1px solid #32435b;background:radial-gradient(ellipse at 70% 0,#284b78,#131e34 65%)}.visual::before{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff05 1px,transparent 1px),linear-gradient(90deg,#ffffff05 1px,transparent 1px);background-size:22px 22px}.visual.forms{background:radial-gradient(ellipse at 70% 0,#244b82,#111f36 70%)}.visual.study{background:radial-gradient(ellipse at 80% 10%,#224c60,#10232e 75%)}.visual.arcade{background:radial-gradient(ellipse at 80% 0,#493c78,#1b1d33 70%)}.art{position:relative;width:76%;height:120px;border:1px solid #7190b255;border-radius:10px;background:#0c1525;box-shadow:0 16px 30px #03071270;padding:12px;transform:rotate(-3deg)}.artbar{display:flex;gap:4px;border-bottom:1px solid #33465d;padding-bottom:8px;margin-bottom:10px}.artbar b{width:5px;height:5px;border-radius:50%;background:#6b9ece}.artbar b:nth-child(2){background:#4d607a}.artbar b:nth-child(3){background:#4d607a}.form-art{display:grid;grid-template-columns:1fr .65fr;gap:12px}.form-art .fields{display:grid;gap:7px}.field{height:12px;border:1px solid #47638a;background:#1b2a40;border-radius:3px}.field:nth-child(2){border-color:#79a2da}.field-submit{height:13px;width:53%;background:#377cdd;border-radius:3px}.form-side{background:#213b61;border:1px solid #41699d;border-radius:5px;display:grid;place-items:center;color:#b3d2ff;font:26px ui-monospace,monospace}.study-art{display:grid;grid-template-columns:.7fr 1.3fr;gap:9px}.study-nav{background:#193c43;border-radius:4px;padding:7px}.study-nav i{display:block;width:100%;height:5px;background:#72b1b46e;margin:6px 0;border-radius:6px}.study-content{display:grid;gap:7px}.study-content .line{height:18px;border:1px solid #4b9297;border-radius:4px;background:#23505c;display:flex;align-items:center;padding:4px;gap:4px}.line:before{content:"";width:8px;height:8px;border-radius:2px;background:#6dd2c5}.line:after{content:"";height:4px;width:63%;background:#8bc5c6;border-radius:2px}.arcade-art{background:#17172c;text-align:center;border-color:#9481c077}.pixel{color:#c4a4ff;font:800 25px/1.1 ui-monospace,monospace;letter-spacing:-.08em;margin:10px 0 8px}.pixel-meter{height:7px;width:56%;background:#52416f;border:1px solid #8867a9;margin:auto}.pixel-meter::before{display:block;content:"";width:68%;height:100%;background:#af8ae6}.project-body{padding:21px;display:flex;flex-direction:column;flex:1}.project-type{font:700 12px ui-monospace,monospace;color:#8fbdf4;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}.project h3{margin-bottom:10px;font-size:1.35rem}.project p{font-size:15px;line-height:1.6;margin-bottom:16px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}.tags span{background:#1c2b40;color:#bfcee1;border:1px solid #33465b;border-radius:5px;font-size:12px;line-height:1.5;padding:3px 8px}.project .btn{align-self:flex-start;margin-top:auto;min-height:38px;padding:7px 12px;font-size:14px}.more-projects{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.compact{display:flex;gap:16px;align-items:center;padding:17px 19px;border:1px solid #2a394f;border-radius:10px;background:#101a2b}.compact:hover{border-color:#638abe}.compact h3{font-size:1.05rem;margin-bottom:4px;letter-spacing:-.02em}.compact p{font-size:14px}.compact .small-link{margin-left:auto;color:#93c5fd;font-weight:700;font-size:13px;white-space:nowrap}.about-grid{display:grid;grid-template-columns:1.14fr .86fr;gap:60px}.about-copy p{margin:18px 0;font-size:1.04rem;max-width:700px}.focus-list{background:#111a2b;border:1px solid #2a394f;border-radius:12px;padding:22px}.focus-list h3{font-size:1.25rem;margin-bottom:12px}.focus-list div{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-top:1px solid #2a394f}.focus-list strong{display:block;font-size:15px}.focus-list p{font-size:14px}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill-group{padding:23px;border:1px solid #2a394f;border-radius:12px;background:#111a2b}.skill-group .symbol{margin-bottom:16px}.skill-group h3{font-size:1.25rem;margin-bottom:10px}.skill-group p{font-size:14px;margin-bottom:17px}.skill-group .tags{margin:0}.career{display:grid;grid-template-columns:1fr 1fr;gap:45px}.career h3{font-size:1.55rem;margin-bottom:24px}.timeline{padding:0;list-style:none;margin:0;border-left:1px solid #354966}.timeline li{position:relative;padding:0 0 26px 24px}.timeline li::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:#75b5ff;box-shadow:0 0 0 5px #122844}.timeline strong{display:block;margin:6px 0 3px;font-size:17px;line-height:1.3}.timeline time{font:600 13px ui-monospace,monospace;color:#93c5fd}.timeline p{font-size:15px}.timeline .org{color:#bcd0e7;font-size:14px;margin-bottom:8px}.contact{padding:75px 0;text-align:center;background:radial-gradient(ellipse at 50% 100%,#203b624d,transparent 65%)}.contact p{max-width:630px;margin:18px auto 25px}.contact .buttons{justify-content:center}.footer{border-top:1px solid #26354b;color:#9eb0c6;font-size:14px;padding:22px 0}.footer .wrap{display:flex;justify-content:space-between;gap:15px}.footer a:hover{color:#93c5fd}@media(max-width:900px){.hero-inner{gap:30px;grid-template-columns:1.15fr .85fr;padding:70px 0}.hero h1{font-size:clamp(3rem,6.4vw,4.8rem)}.navlinks{gap:14px}.navlinks a{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column;gap:10px}.skill-grid{grid-template-columns:1fr 1fr}.about-grid{gap:26px}.career{gap:28px}}@media(max-width:680px){.wrap{width:calc(100% - 32px)}.nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#101a2b;border-bottom:1px solid var(--line);padding:17px 24px;flex-direction:column;align-items:stretch;gap:4px}.navlinks.open{display:flex}.navlinks a{padding:10px 4px;font-size:15px}.navlinks .contact-link{margin-top:5px;text-align:center}.hero-inner{grid-template-columns:1fr;padding:52px 0;gap:36px}.hero h1{font-size:clamp(3.1rem,13vw,4.5rem)}.profile-panel{padding:21px}.section{padding:56px 0}.grid,.skill-grid,.about-grid,.career,.more-projects{grid-template-columns:1fr}.project .visual{height:170px}.project-body{padding:20px}.compact{gap:10px;padding:14px}.compact .small-link{font-size:12px}.contact{padding:56px 0}.footer .wrap{flex-direction:column;text-align:center}.career h3{margin-bottom:20px}.career{gap:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="header"><div class="wrap nav">
+<a href="#inicio" class="brand" aria-label="Kevin Silva Lopes, início"><span class="mark">KS</span><span>Kevin Silva Lopes</span></a>
+<button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<nav id="navlinks" class="navlinks" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="#habilidades">Habilidades</a><a href="#trajetoria">Trajetória</a><a href="#contato" class="contact-link">Contato</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="inicio">
+<div class="wrap hero-inner">
+<div><div class="eyebrow">Administração · Tecnologia · Inovação</div><h1>Kevin Silva <span>Lopes.</span></h1><p class="intro">Integro gestão, dados e desenvolvimento web para transformar desafios em soluções digitais úteis, organizadas e eficientes.</p><div class="buttons"><a class="btn primary" href="#projetos">Conhecer meus projetos</a><a class="btn secondary" href="https://github.com/PKevin333" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/kevinsilvalopes-adm/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><div class="loc">São Luís, Maranhão · Brasil</div></div>
+<div class="profile-panel"><div class="terminal-bar"><i></i><i></i><i></i><span>kevin.dev / perfil</span></div><div class="panel-name">Minha atuação</div><h2>Gestão que entende tecnologia.</h2><ul class="panel-list"><li><span class="symbol">&lt;/&gt;</span>Desenvolvimento front-end</li><li><span class="symbol">▥</span>Análise de dados e indicadores</li><li><span class="symbol">↔</span>Automação e melhoria de processos</li></ul><div class="panel-foot"><b>Programa Trilhas</b><span>· Desenvolvimento contínuo</span></div></div>
+</div></section>
+<section class="section" id="projetos"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Portfólio de projetos</p><h2>O que desenvolvi.</h2></div><p>Projetos do Programa Trilhas e iniciativas pessoais que conectam aprendizado, tecnologia e necessidades reais.</p></div>
+<div class="filter" role="group" aria-label="Filtrar projetos"><button data-filter="all" aria-pressed="true">Todos os projetos</button><button data-filter="trilhas" aria-pressed="false">Programa Trilhas</button><button data-filter="pessoal" aria-pressed="false">Pessoais</button></div>
+<div class="grid" id="project-grid">
+<article class="project" data-category="trilhas"><div class="visual forms" aria-hidden="true"><div class="art"><div class="artbar"><b></b><b></b><b></b></div><div class="form-art"><div class="fields"><div class="field"></div><div class="field"></div><div class="field"></div><div class="field-submit"></div></div><div class="form-side">✓</div></div></div></div><div class="project-body"><div class="project-type">Trilhas · Desafio 2</div><h3>Formulário de inscrição</h3><p>Projeto em dupla de um formulário responsivo, com validação de CPF, e-mail, telefone e data de nascimento. Prática de estrutura semântica e colaboração com Git.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span></div><a class="btn secondary" href="https://github.com/PKevin333/Desafio-Trilhas-2" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+<article class="project" data-category="pessoal"><div class="visual study" aria-hidden="true"><div class="art"><div class="artbar"><b></b><b></b><b></b></div><div class="study-art"><div class="study-nav"><i></i><i></i><i></i><i></i></div><div class="study-content"><div class="line"></div><div class="line"></div><div class="line"></div></div></div></div></div><div class="project-body"><div class="project-type">Projeto pessoal</div><h3>Study Always</h3><p>Plataforma para organizar estudos e apoiar o planejamento da rotina. O projeto explora desenvolvimento em TypeScript, integração com Firebase e recursos de apoio com IA.</p><div class="tags"><span>TypeScript</span><span>Vite</span><span>Firebase</span><span>Gemini API</span></div><a class="btn secondary" href="https://github.com/PKevin333/Study-Always" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+<article class="project" data-category="trilhas"><div class="visual arcade" aria-hidden="true"><div class="art arcade-art"><div class="artbar"><b></b><b></b><b></b></div><div class="pixel">PLAYER 01</div><div class="pixel-meter"></div></div></div><div class="project-body"><div class="project-type">Trilhas · Desafio 1</div><h3>Portfólio profissional</h3><p>O ponto de partida da minha jornada no Trilhas: uma apresentação gamificada feita com HTML e CSS, evoluída para este portfólio profissional.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>Responsividade</span><span>Acessibilidade</span></div><a class="btn secondary" href="https://github.com/PKevin333/Inova-Maranhao-Desafio-1" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+<article class="project" data-category="trilhas"><div class="visual forms" aria-hidden="true"><div class="art"><div class="artbar"><b></b><b></b><b></b></div><div class="form-art"><div class="fields"><div class="field"></div><div class="field"></div><div class="field-submit"></div></div><div class="form-side">{ }</div></div></div></div><div class="project-body"><div class="project-type">Trilhas · Projeto anterior</div><h3>Trilhas Project</h3><p>Formulário de inscrição e simulação de login com validações do lado do cliente e armazenamento local, sem banco de dados.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>localStorage</span></div><a class="btn secondary" href="https://github.com/PKevin333/trilhas-project" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+<article class="project" data-category="pessoal"><div class="visual study" aria-hidden="true"><div class="art"><div class="artbar"><b></b><b></b><b></b></div><div class="study-art"><div class="study-nav"><i></i><i></i><i></i></div><div class="study-content"><div class="line"></div><div class="line"></div><div class="line"></div></div></div></div></div><div class="project-body"><div class="project-type">Projeto pessoal</div><h3>Plano Aprovado</h3><p>Plataforma voltada à organização do estudo, produtividade e planejamento acadêmico.</p><div class="tags"><span>TypeScript</span><span>Organização de estudos</span></div><a class="btn secondary" href="https://github.com/PKevin333/Plano-Aprovado" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+<article class="project" data-category="pessoal"><div class="visual" aria-hidden="true"><div class="art"><div class="artbar"><b></b><b></b><b></b></div><div class="form-art"><div class="fields"><div class="field"></div><div class="field"></div><div class="field"></div></div><div class="form-side">▤</div></div></div></div><div class="project-body"><div class="project-type">Projeto pessoal</div><h3>Scanner SIPAC</h3><p>Repositório apresentado na versão inicial do portfólio, relacionado a soluções digitais para rotinas administrativas.</p><div class="tags"><span>HTML</span></div><a class="btn secondary" href="https://github.com/PKevin333/scanner-sipac" target="_blank" rel="noopener noreferrer">Ver repositório</a></div></article>
+</div></div></section>
+<section class="section" id="sobre"><div class="wrap about-grid"><div class="about-copy"><p class="eyebrow">Quem sou</p><h2>Entre gestão e soluções digitais.</h2><p>Sou estudante de Administração, com formação técnica em Administração e Logística e formação técnica em Informática. Minha trajetória reúne experiências no setor público, análise de dados e desenvolvimento de soluções tecnológicas.</p><p>Na PRF e no TCE-MA, atuei em atividades administrativas, acompanhando indicadores, processos, documentos e controles. Tenho interesse em tornar o trabalho mais eficiente com dados, automação e desenvolvimento de software.</p><p>Durante o Programa Trilhas, aprofundei fundamentos de desenvolvimento web, versionamento e trabalho colaborativo, aplicando esses conhecimentos em projetos práticos.</p></div><aside class="focus-list"><h3>Áreas de interesse</h3><div><span class="symbol">&lt;/&gt;</span><section><strong>Desenvolvimento web</strong><p>Interfaces acessíveis e responsivas.</p></section></div><div><span class="symbol">▥</span><section><strong>Dados e BI</strong><p>Relatórios, modelagem e indicadores.</p></section></div><div><span class="symbol">↔</span><section><strong>Gestão e automação</strong><p>Fluxos, processos e melhoria contínua.</p></section></div></aside></div></section>
+<section class="section" id="habilidades"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Conhecimentos</p><h2>Minhas habilidades.</h2></div><p>Ferramentas que utilizo na prática e tecnologias que venho desenvolvendo.</p></div><div class="skill-grid">
+<article class="skill-group"><span class="symbol">&lt;/&gt;</span><h3>Desenvolvimento</h3><p>Fundamentos e projetos de desenvolvimento front-end.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>Git</span><span>GitHub</span></div></article>
+<article class="skill-group"><span class="symbol">▥</span><h3>Dados & inteligência</h3><p>Análise de informações e suporte à tomada de decisão.</p><div class="tags"><span>Excel avançado</span><span>Power BI</span><span>Dashboards</span><span>KPIs</span><span>Modelagem de dados</span></div></article>
+<article class="skill-group"><span class="symbol">↔</span><h3>Gestão & automação</h3><p>Melhoria de processos e organização das atividades.</p><div class="tags"><span>Power Automate</span><span>Gestão de contratos</span><span>Compras</span><span>Controle patrimonial</span><span>Scrum</span><span>Kanban</span></div></article>
+</div></div></section>
+<section class="section" id="trajetoria"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Trajetória profissional</p><h2>Experiência e formação.</h2></div></div><div class="career"><div><h3>Experiência profissional</h3><ol class="timeline"><li><time>2026 — Atual</time><strong>Estagiário Administrativo</strong><p class="org">Polícia Rodoviária Federal (PRF)</p><p>Indicadores e relatórios em Excel, rotinas administrativas, controle patrimonial, compras e contratos.</p></li><li><time>2024 — 2025</time><strong>Estagiário Administrativo</strong><p class="org">Tribunal de Contas do Estado do Maranhão (TCE-MA)</p><p>Análise de dados operacionais, automação de fluxos, inteligência artificial e digitalização documental.</p></li></ol></div><div><h3>Formação acadêmica</h3><ol class="timeline"><li><time>2024 — 2028 · Em andamento</time><strong>Bacharelado em Administração</strong><p>União das Américas</p></li><li><time>2025 — 2026</time><strong>Técnico em Informática</strong><p>Instituto Federal de Rondônia</p></li><li><time>2023 — 2024</time><strong>Técnico em Administração</strong><p>Senac Maranhão</p></li><li><time>2023 — 2024</time><strong>Técnico em Logística</strong><p>Senac São Paulo</p></li></ol></div></div></div></section>
+<section class="contact" id="contato"><div class="wrap"><p class="eyebrow">Conexões profissionais</p><h2>Vamos conversar?</h2><p>Conheça mais sobre minha trajetória ou acompanhe meus projetos e contribuições. Estou aberto a trocar experiências e construir novas soluções.</p><div class="buttons"><a class="btn primary" href="https://www.linkedin.com/in/kevinsilvalopes-adm/" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn</a><a class="btn secondary" href="https://github.com/PKevin333" target="_blank" rel="noopener noreferrer">Meu perfil no GitHub</a></div></div></section>
+</main><footer class="footer"><div class="wrap"><span>© 2026 Kevin Silva Lopes</span><span>Programa Trilhas · <a href="#inicio">Voltar ao início</a></span></div></footer>
+<script>
+// Menu responsivo, filtros de projetos e navegação por seções.
+const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Abrir menu');}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');});
+nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+const filters=[...document.querySelectorAll('[data-filter]')],projects=[...document.querySelectorAll('[data-category]')];
+filters.forEach(button=>button.addEventListener('click',()=>{const category=button.dataset.filter;filters.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));projects.forEach(p=>p.hidden=category!=='all'&&p.dataset.category!==category);}));
+if('IntersectionObserver' in window){const links=[...nav.querySelectorAll('a')];const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)links.forEach(a=>{a.classList.toggle('active',a.hash==='#'+entry.target.id);if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});});},{rootMargin:'-25% 0px -50% 0px'});document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));}
+</script>
+</body></html>
